@@ -1,0 +1,25 @@
+# --- システム・エディタ設定 ---
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# --- Backend (Java/Gradle) ---
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+bin/
+out/
+target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/bin/
+
+# --- Frontend (Node.js/Next.js) ---
+node_modules/
+.next/
+dist/
+build/
+.env
+.env.local
